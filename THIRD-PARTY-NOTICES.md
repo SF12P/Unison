@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-Unison - Made By SF12P - Uses The Software, Fonts And Data Below. Each Part Keeps Its Own License.
+Unison - Made By SF12P - Uses The Software, Fonts And Data Below.
 The License Texts Are At The End Of This File.
 
 ## Whisper.net
